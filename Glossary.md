@@ -1,3 +1,6 @@
+
+RTK2go® is a community [NTRIP Caster](https://www.use-snip.com/kb/knowledge-base/question-what-is-an-ntrip-caster/) created to allow you to publish your GNSS correction streams for others to use with their [NTRIP Clients](https://www.use-snip.com/kb/knowledge-base/question-what-is-an-ntrip-client/).
+
 CLI - Command-line interface
 
 FW - Firmware
