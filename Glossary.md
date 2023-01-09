@@ -1,10 +1,10 @@
-Abbreviation Definition
 CLI - Command-line interface
-FW- Firmware
-LiPo
-Lithium polymer
-NTRIP
-Networked transport of RTCM via internet protocol
+
+FW - Firmware
+
+LiPo - Lithium polymer
+
+NTRIP - Networked transport of RTCM via internet protocol
 NVDS
 Non-volatile data storage
 RTK
